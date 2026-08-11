@@ -15,8 +15,9 @@ Personal homelab used for learning and experimenting with:
 
 ## Hardware
 
-| Device |   CPU    | RAM | Role |
-| laptop | i7 2670qm | ... | Proxmox |
+| Device | CPU | RAM | Role |
+|---|---|---:|---|
+| ... | ... | ... | Proxmox |
 | ... | ... | ... | Server |
 | ... | ... | ... | NAS |
 
