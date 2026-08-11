@@ -17,20 +17,19 @@ Personal homelab used for learning and experimenting with:
 
 | Device | CPU | RAM | Role |
 |---|---|---:|---|
-| ... | ... | ... | Proxmox |
-| ... | ... | ... | Server |
-| ... | ... | ... | NAS |
+| laptop | i7 2670qm | 8gb ddr3 ram | Proxmox |
+| laptop | i3 6006u | 8gb ddr3 ram | Server & daily |
+| stb hg680p | ... | ... | router |
 
 ## Software
 
 - Proxmox VE
-- Debian
 - Linux
 - LXC
 - QEMU/KVM
 - Tailscale
 - NFS
-- ...
+- 
 
 ## Network
 
