@@ -1,6 +1,3 @@
-# Homelab-Infrastructure
-this is my homelab setup
-
 # My Homelab Infrastructure
 
 Personal homelab used for learning and experimenting with:
@@ -18,9 +15,8 @@ Personal homelab used for learning and experimenting with:
 
 ## Hardware
 
-| Device | CPU | RAM | Role |
-|---|---|---:|---|
-| ... | ... | ... | Proxmox |
+| Device |   CPU    | RAM | Role |
+| laptop | i7 2670qm | ... | Proxmox |
 | ... | ... | ... | Server |
 | ... | ... | ... | NAS |
 
